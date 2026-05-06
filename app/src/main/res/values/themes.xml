@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- Base application theme. -->
+
+    <style name="Base.Theme.SilkSense" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Customize your dark theme here. -->
+
+        <item name="colorPrimary">@color/neon_green</item>
+
+        <item name="colorSecondary">@color/neon_blue</item>
+
+        <item name="android:windowBackground">@color/bg_dark</item>
+
+
+
+        <!-- Make the top status bar blend into the background -->
+
+        <item name="android:statusBarColor">@color/bg_dark</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+
+
+    <style name="Theme.SilkSense" parent="Base.Theme.SilkSense" />
+
+
+
+    <!-- Updated for Right-to-Left Slide -->
+
+    <style name="DialogAnimation">
+
+        <item name="android:windowEnterAnimation">@anim/slide_in_right</item>
+
+        <item name="android:windowExitAnimation">@anim/slide_out_right</item>
+
+    </style>
+
+    <!-- The Custom Carpet Roll Animation -->
+    <style name="CarpetRollAnimation">
+        <item name="android:windowEnterAnimation">@anim/unroll</item>
+        <item name="android:windowExitAnimation">@anim/roll_up</item>
+    </style>
+    <!-- Updated: Smooth Slide-Up for Bottom Sheets -->
+    <style name="PremiumBottomSheetAnimation">
+        <item name="android:windowEnterAnimation">@anim/sheet_slide_up</item>
+        <item name="android:windowExitAnimation">@anim/sheet_slide_down</item>
+    </style>
+    <!-- 1. The Shape Appearance (Deep rounded top corners) -->
+    <style name="ShapeAppearance.SilkSense.BottomSheet" parent="ShapeAppearance.MaterialComponents.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">32dp</item>
+        <item name="cornerSizeTopRight">32dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- 2. The missing "CustomBottomSheetShape" -->
+    <style name="CustomBottomSheetShape" parent="Widget.MaterialComponents.BottomSheet.Modal">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.SilkSense.BottomSheet</item>
+        <item name="backgroundTint">@color/bg_dark</item>
+    </style>
+    <!-- Apply it to your BottomSheet Theme -->
+    <style name="Theme.SilkSense.BottomSheet" parent="Theme.MaterialComponents.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/CustomBottomSheetShape</item>
+        <item name="android:windowAnimationStyle">@style/PremiumBottomSheetAnimation</item>
+    </style>
+
+
+</resources>

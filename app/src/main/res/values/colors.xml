@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_dark">#0F0F1E</color>
+    <color name="bg_surface">#1A1A2E</color>
+
+    <!-- Neon Status Indicators -->
+    <color name="neon_green">#00C35A</color> <!-- Safe / Optimal -->
+    <color name="neon_blue">#01B4E4</color>  <!-- Humidity -->
+    <color name="warning_orange">#FF9800</color> <!-- Caution -->
+    <color name="danger_red">#E63946</color> <!-- Danger / High Temp -->
+
+    <!-- Typography -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#888899</color>
+    <color name="grey_stroke">#4A4A4A</color> <!-- A subtle, metallic grey -->
+    <!-- 🍏 THE MISSING COLORS -->
+    <color name="bg_dark_card">#1A1A2E</color>  <!-- Deep Navy/Black for the card -->
+    <color name="cinematic_red">#E63946</color>  <!-- The sharp red for the title -->
+<!--    <color name="neon_green">#39FF14</color>    &lt;!&ndash; Accent color for the dismiss button &ndash;&gt;-->
+
+<!--    &lt;!&ndash; Ensure your original bg_dark is also here if not already &ndash;&gt;-->
+<!--    <color name="bg_dark">#0F0F1E</color>-->
+
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active state (clicked) -->
+    <item android:color="@color/neon_green" android:state_focused="true" />
+
+    <!-- Idle state (not clicked) -->
+    <item android:color="@color/grey_stroke" />
+</selector>

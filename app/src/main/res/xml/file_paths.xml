@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Allow sharing the SilkSense images we generate -->
+    <cache-path name="shared_images" path="images/" />
+    <!-- Allow sharing the CSV files we generate -->
+    <cache-path name="shared_exports" path="exports/" />
+</paths>

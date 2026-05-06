@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Header Padding - Standard Phones (5-5.5") -->
+    <dimen name="header_padding_top">32dp</dimen>
+    <dimen name="header_padding_horizontal">24dp</dimen>
+    <dimen name="header_padding_bottom">16dp</dimen>
+
+    <!-- Section Margins - Standard Phones -->
+    <dimen name="section_margin_top">32dp</dimen>
+    <dimen name="section_margin_horizontal">24dp</dimen>
+    <dimen name="section_margin_bottom">8dp</dimen>
+
+    <!-- Content Padding -->
+    <dimen name="content_padding">24dp</dimen>
+    <dimen name="content_padding_vertical">32dp</dimen>
+
+    <!-- FAB Positioning -->
+    <dimen name="fab_margin_bottom">120dp</dimen>
+</resources>

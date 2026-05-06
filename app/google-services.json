@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "34557329440",
+    "project_id": "silksense",
+    "storage_bucket": "silksense.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34557329440:android:af71d3f38aa68285b53c45",
+        "android_client_info": {
+          "package_name": "com.example.silksense"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "34557329440-96svormi3g5lpqqkr12mkb4vrvij2472.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.silksense",
+            "certificate_hash": "bdd8efd57f07ad9c07f742c9c7412014fd046e3b"
+          }
+        },
+        {
+          "client_id": "34557329440-3t3bfpra0bmdg9k4hupmec6o5ahm55bi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-C3HwmpJkUkVCYcB9_ya6sptf5j5UeSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "34557329440-3t3bfpra0bmdg9k4hupmec6o5ahm55bi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
